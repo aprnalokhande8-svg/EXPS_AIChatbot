@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Java Assistant - EXPS Nexus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <div class="avatar">🤖</div>
+            <div class="header-info">
+                <h2>Nexus AI Assistant</h2>
+                <p><span class="online-dot"></span> Online | Java Expert</p>
+            </div>
+        </div>
+
+        <div class="chat-box" id="chatBox">
+            <div class="bot-message message">
+                Hello! 👋 I am your interactive AI Java Assistant. Ask me anything about Java or click a topic below!
+            </div>
+        </div>
+
+        <div class="quick-chips">
+            <button onclick="sendQuickMessage('What is Java?')">☕ What is Java?</button>
+            <button onclick="sendQuickMessage('OOPs concepts')">🧩 OOPs Concepts</button>
+            <button onclick="sendQuickMessage('Features of Java')">⚡ Features</button>
+            <button onclick="sendQuickMessage('Help')">❓ Help</button>
+        </div>
+
+        <div class="chat-input-area">
+            <input type="text" id="userInput" placeholder="Type a Java topic or question..." onkeypress="handleKeyPress(event)">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
